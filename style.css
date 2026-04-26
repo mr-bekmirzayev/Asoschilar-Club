@@ -1,0 +1,792 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    cursor: url("./images/ChatGPT\ Image\ Jan\ 18\,\ 2026\,\ 10_10_31\ AM.png"), auto;
+    background-color: rgba(13, 13, 13, 1);
+    background-image: url(./images/Asoschilar.png);
+    width: 100%;
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+}
+.container {
+    max-width: 1300px;
+    width: 100%;
+    margin: auto;
+}
+
+@font-face {
+    font-family: "poppins";
+    src: url(./font/Poppins-Medium.ttf);
+}
+
+@font-face {
+    font-family: "inter";
+    src: url(./font/Poppins-Medium.ttf);
+}
+
+header {
+    cursor: url("./images/ChatGPT\ Image\ Jan\ 18\,\ 2026\,\ 09_28_45\ AM.png"), auto;
+    margin: 60px;
+    display: flex;
+    align-items: center;
+    gap: 280px;
+    margin-bottom: 150px;
+}
+
+.header-div {
+    background-color: black;
+    align-items: center;
+    display: flex;
+    border-radius: 50px;
+    width: 480px;
+    height: 61px;
+    border: solid rgba(38, 38, 38, 1);
+    background-color: rgba(23, 23, 23, 0.6);
+}
+
+.header-ul {
+    /* font-family: poppins; */
+    color: rgba(122, 122, 122, 1);
+    display: flex;
+    list-style: none;
+    gap: 48px;
+}
+
+.header-link {
+    font-size: 16px;
+    color: rgba(122, 122, 122, 1);
+    text-decoration: none;
+    font-family: inter;
+}
+
+.header-ul {
+    background-color: rgba(38, 38, 38, 1);
+    padding: 16px 16px;
+    border-radius: 50px;
+}
+
+.tel_nomer {
+    display: flex;
+    align-items: center;
+    padding: 16px 27px 16px 28px;
+    border-radius: 50px;
+    color: rgba(204, 204, 204, 1);
+    height: 52px;
+    background-color: rgba(23, 23, 23, 0.6);
+    border: solid 1px rgba(38, 38, 38, 1);
+    font-family: poppins;
+}
+
+.asoschilar-club {
+    justify-content: center;
+    text-align: center;
+    line-height: 100px;
+    margin-bottom: 150px;
+}
+
+.asoschilar-club>h2 {
+    font-size: 132px;
+    font-weight: 500;
+    font-family: "inter";
+    line-height: 132px;
+
+    background: linear-gradient(to right,
+            rgba(255, 255, 247, 1),
+            rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+}
+
+.asoschilar-club>p {
+    font-size: 30px;
+    color: rgba(125, 127, 120, 1);
+    font-family: inter;
+    line-height: normal;
+}
+
+.asoschilar-club>button {
+    align-items: center;
+    padding: 5px 20px;
+    font-family: poppins;
+    border-radius: 22px;
+    border: none;
+    width: 165px;
+    height: 38px;
+}
+
+.dumaloq-rasm {
+    display: flex;
+    width: 281px;
+    position: absolute;
+    left: 1240px;
+    top: 550px;
+}
+
+.birgalikda_cards {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.birgalikda>h2 {
+    text-align: center;
+    font-family: "inter";
+    line-height: 132px;
+    font-weight: normal;
+    margin-bottom: 10px;
+
+    background: linear-gradient(to right,
+            rgba(255, 255, 247, 1),
+            rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+
+}
+
+.birgalikda_cards {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* Vertikal hizalash qo'shildi */
+    gap: 20px;
+    /* kartalar orasiga kichik bo'shliq */
+}
+
+.birgalikda_cards {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 150px;
+}
+
+.white-color {
+    background-color: white;
+    border-radius: 29px;
+    padding: 15px;
+    position: relative;
+    bottom: 20px;
+}
+
+.birgalikda-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 30px;
+    width: 254px;
+    height: 200px;
+    gap: 20px;
+    text-align: center;
+    background-color: rgba(27, 27, 27, 1);
+    color: rgba(204, 204, 204, 1);
+
+    font-family: poppins;
+    font-weight: 400;
+}
+
+.birgalikda-card>p {
+    width: 251px;
+}
+
+h2 {
+    margin-bottom: 80px;
+}
+
+.imtiyozlari>h2 {
+    text-align: center;
+    font-family: "inter";
+    line-height: 132px;
+    font-weight: normal;
+    margin-bottom: 10px;
+
+    background: linear-gradient(to right,
+            rgba(255, 255, 247, 1),
+            rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+
+}
+
+.imtiyozlar {
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+}
+
+.imtiyoz {
+    display: flex;
+    align-items: center;
+    width: 329px;
+    height: 121px;
+    border-radius: 30px;
+    color: rgba(204, 204, 204, 1);
+    background-color: rgba(27, 27, 27, 1);
+    border: solid rgba(38, 38, 38, 1);
+    gap: 10px;
+    margin-bottom: 82px;
+}
+
+.imtiyoz>p {
+    font-family: poppins;
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-weight: 100;
+}
+
+.inputs {
+    display: flex;
+}
+
+.biznesim>h1 {
+    text-align: center;
+    font-family: "inter";
+    font-weight: normal;
+    margin-bottom: 10px;
+
+    background: linear-gradient(to right,
+            rgba(255, 255, 247, 1),
+            rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+
+}
+
+.biznesim>h1 {
+    margin-bottom: 50px;
+}
+
+.inputs {
+    justify-content: center;
+    gap: 32px;
+    align-items: center;
+    margin: 80px;
+}
+
+.ariza-tugmasi {
+    display: flex;
+    padding: 15px 30px;
+    border-radius: 22px;
+    border: none;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 15px;
+    font-family: poppins;
+
+}
+
+.inputs>label>p {
+    color: white;
+    font-family: poppins;
+    font-size: 11px;
+}
+
+.inputs>label>input {
+    border: none;
+    padding: 10px 25px;
+    border-radius: 55px;
+}
+
+.biz-kimmiz {
+    margin-bottom: 80px;
+}
+
+.biz-kimmiz>h2 {
+    text-align: center;
+    font-family: "inter";
+    font-weight: normal;
+    margin-bottom: 80px;
+
+    background: linear-gradient(to right,
+            rgba(255, 255, 247, 1),
+            rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+
+}
+
+.biz-kimmiz_father {
+    display: flex;
+    font-family: poppins;
+    color: rgba(204, 204, 204, 1);
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.biz-kimmiz_title {
+    width: 300px;
+}
+
+.static {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+.daftarcha {
+    transform: rotate(18deg);
+    position: relative;
+    left: 1259px;
+    bottom: 197px;
+}
+
+.missiya {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+.missiyamiz_title {
+    padding: 50px 97px;
+    font-family: poppins;
+    border-radius: 55px;
+    font-size: 45px;
+    background-color: white;
+}
+
+.statistika {
+    margin-bottom: 80px;
+}
+
+.statistika>h2 {
+    text-align: center;
+    font-family: "inter";
+    font-weight: normal;
+    margin-bottom: 80px;
+
+    background: linear-gradient(to right,
+            rgba(255, 255, 247, 1),
+            rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+}
+
+.missiyamiz-h2 {
+    text-align: center;
+    font-family: "inter";
+    font-weight: normal;
+    margin-bottom: 80px;
+
+    background: linear-gradient(to right,
+            rgba(255, 255, 247, 1),
+            rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+}
+
+.nima-uchun {
+    margin-bottom: 82px;
+}
+
+.qoshilish_cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 82px;
+}
+
+.qoshilish-card {
+    display: flex;
+    align-items: center;
+    gap: 39px;
+    font-family: poppins;
+    font-weight: 400;
+    padding: 50px;
+    border-radius: 24px;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.shartlar_cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 52px;
+    margin-bottom: 167px;
+    justify-content: center;
+}
+
+.shartlar-card {
+    display: flex;
+    color: white;
+    font-family: poppins;
+    font-weight: 200;
+    width: 275px;
+    align-items: center;
+    background-color: rgba(27, 27, 27, 1);
+    gap: 16px;
+}
+
+.shartlar-card {
+    padding: 25px;
+    border-radius: 30px;
+    width: 329px;
+    height: 163px;
+}
+
+.white_color {
+    background-color: white;
+    padding: 15px 18px;
+    align-items: center;
+    border-radius: 80px;
+}
+
+.shartlari>h1 {
+    text-align: center;
+    font-family: poppins;
+    font-weight: 100;
+    font-size: 50px;
+    margin-bottom: 40px;
+
+    background: linear-gradient(to right,
+            rgba(255, 255, 247, 1),
+            rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+}
+
+.shartlari>h2 {
+    text-align: center;
+    font-family: poppins;
+    font-weight: 400;
+    font-size: 30px;
+
+    background: linear-gradient(to right,
+            rgba(255, 255, 247, 1),
+            rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+}
+
+.background_white {
+    background-color: white;
+    padding: 87px 210px;
+    margin-bottom: 110px;
+}
+
+.uchrashuv>h2 {
+    text-align: center;
+    font-family: poppins;
+    font-weight: 400;
+    font-size: 30px;
+    margin-bottom: 92px;
+
+    background: linear-gradient(to right,
+     rgba(0, 0, 0, 1),
+     rgba(24, 24, 24, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+}
+.uchrashuv_father{
+    display: grid;
+    gap: 14px 20px;
+    grid-template-columns: 1fr 1fr;
+}
+.uchrashuv_father>div{
+    font-family: poppins;
+    font-weight: 500;
+    width: 457px;
+    display: flex;
+    gap: 10px;
+}
+.bosqichlar_cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 57px;
+}
+.bosqichlar-card{
+    font-family: poppins;
+}
+.bosqichlar-card>p{
+    width: 180px;
+}
+.background__white{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+.bosqichlar_cards {
+    padding: 25px 5px;
+    font-family: poppins;
+    border-radius: 55px;
+    /* font-size: 45px; */
+    background-color: white;
+}
+.qoshilish-sorovi>h1{
+    margin-bottom: 50px;
+    text-align: center;
+    font-family: poppins;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 400;
+    font-size: 58px;
+    letter-spacing: 1px;
+}
+.qoshilish-sorovi_1{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.qoshilish-sorovi_1>h3{
+    font-family: poppins;
+    font-weight: 400;
+    background: linear-gradient(to right,
+     rgba(255, 255, 247, 1),
+     rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+}
+.qoshilish-sorovi_1>h4{
+    font-family: poppins;
+    font-size: 115px;
+    font-weight: 500;
+    color: rgba(204, 204, 204, 1);
+}
+.tarif-bg_3{
+    position: relative;
+    bottom: 50px;
+    left: 5px;
+    z-index: 1;
+    filter: brightness(28%);
+}
+.oylik-tariflar_cards{
+    display: flex;
+    gap: 44px;
+    justify-content: center;
+    list-style: none;
+}
+.tarif-card>p{
+    position: relative;
+    z-index: 2;
+    top: 35px;
+    left: 14px;
+    font-family: poppins;
+    color: rgba(204, 204, 204, 1);
+    text-align: center;
+}
+.tarif-text{
+    font-size: 32px;
+}
+.tarif-text_1{
+    font-size: 15px;
+    font-weight: 400;
+}
+.tarif-card{
+    width: 282px;
+    height: 139px;
+    border-radius: 30px;
+    background-color: rgba(48, 48, 48, 1);
+}
+.oylik-tariflar_cards .tarif-card:nth-child(2) {
+    position: relative;
+    top: 108px;
+}
+.qoshilish-sorovi{
+    margin-bottom: 312px;
+}
+.club-azolari>h2{
+    text-align: center;
+    font-family: poppins;
+    font-weight: 400;
+    font-size: 25px;
+    background: linear-gradient(to right,
+     rgba(255, 255, 247, 1),
+     rgba(255, 255, 247, 0.34));
+
+    background-clip: text;
+    /* standard */
+    -webkit-background-clip: text;
+
+    color: transparent;
+    /* o‘rniga */
+    -webkit-text-fill-color: transparent;
+}
+.club-azolari_cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    font-family: poppins;
+}
+.club-azolari_card{
+    text-align: center;
+    padding: 18px 12px;
+    background-color: rgba(27, 27, 27, 1);
+    border-radius: 30px;
+}
+.club-azolari_card>p{
+    width: 205px;
+    text-align: center;
+}
+.club-azolari_card>h3{
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+    font-weight: 500;
+}
+.club-azolari_card>p{
+    color: rgba(206, 206, 206, 1);
+    font-size: 13px;
+    font-weight: 100;
+}
+.sichqoncha-daftarchasi{
+    position: absolute;
+    right: 0px;
+}
+.savollar_bormi{
+    margin-bottom: 85px;
+}
+.networks_father{
+    display: flex;
+    justify-content: center;
+    font-family: poppins;
+}
+.networks{
+    display: flex;
+    gap: 85px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 22px;
+}
+.site-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ijtimoiy_logo{
+    display: flex;
+    gap: 16px;
+    color: aliceblue;
+}
+.menu_button{
+    display: none;
+}
+@media (max-width:825px) {
+    body{
+        background: none;
+    background-color: rgb(9, 9, 9);
+    }
+    .header-ul, .tel_nomer, .header-div{
+        display: none;
+    }
+    .asoschilar-club>h2{
+        font-size: 45px;
+        line-height: 55px;
+    }
+    .asoschilar-club>h2>br{
+        display: none;
+    }
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .menu_button{
+        display: block;
+        padding: 12px;
+        border: none;
+        border-radius: 25px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+    }
+    .asoschilar-club>p{
+        font-family: 5px;
+    }
+    .birgalikda_cards{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 45px 50px;
+    }
+    .imtiyozlar{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .biz-kimmiz_father{
+        display: flex;
+        justify-content: center;
+    }
+    .qoshilish_cards{
+        display: flex;
+        flex-direction: column;
+        gap: 0px;
+    }
+    .qoshilish-card{
+        border-radius: 5px;
+    }
+    .uchrashuv_father{
+        display: flex;
+        flex-direction: column;
+    }
+    .networks_father{
+        display: flex;
+    }
+}
